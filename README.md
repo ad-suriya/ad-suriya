@@ -2,14 +2,15 @@
 
 Student developer and aspiring cloud engineer building full-stack, AI-powered products — usually shipped in 24 hours flat, across hackathons.
 
-**Stack:** TypeScript / JavaScript · React (Vite) · Node.js (Express) · Python (FastAPI) · PostgreSQL · Firebase · TailwindCSS
+**Stack:** TypeScript / JavaScript · React (Vite) · React Native (Expo) · Node.js (Express) · Python (FastAPI) · PostgreSQL · Firebase / Firestore · Google Cloud · TailwindCSS
 
 ## Projects
 
 | Project | What it does | Role |
 |---|---|---|
-| [**Fin Sentinel**](https://github.com/ad-suriya/finsentinal) | Privacy-preserving fraud intelligence platform — lets independent banks share hashed risk signals and catch cross-institution fraud (smurfing, layering) without exposing raw customer data. Built at VVORTEX 2026 (VIT Chennai) | Team lead |
-| [**Task Weave**](https://github.com/ad-suriya/Vibe2Ship) | An AI focus companion, not a task manager — captures a task from anywhere, builds a time-blocked plan, blocks distracting sites during a session, and reschedules automatically when plans slip. Chrome extension + web dashboard. | Solo project |
+| [**Venvyora**](https://github.com/ad-suriya/venvyora) | AI-powered startup validation — drafts an assumption sheet from an idea, then simulates 2,000 futures over 36 months to show survival, break-even, and what kills the business. [Live demo](https://venvyora.vercel.app). 🏆 1st prize, Clash of Commits | Team lead |
+| [**WEFT**](https://github.com/ad-suriya/WEFT) | Cross-device work execution that remembers where you stopped — turns a one-line goal into a workflow you can pause on one device and resume on another at the exact step. [Android app](https://github.com/ad-suriya/WEFT) + [web dashboard and Chrome extension](https://github.com/ad-suriya/weft-web-app-). Formerly Task Weave. | Group project |
+| [**Fin Sentinel**](https://github.com/ad-suriya/finsentinal) | Fraud intelligence prototype — two simulated banks share hashed identifiers and risk scores to catch cross-institution fraud (smurfing, layering) without exchanging raw customer data. Built at VVORTEX 2026 (VIT Chennai) | Team lead |
 | [**Dayflow**](https://github.com/ad-suriya/oddo-Hackathon) | An HRMS platform centralizing employee records, attendance, leave, and payroll, with separate access levels for employees and HR/admin. | Team lead |
 
 ## Collaborations
