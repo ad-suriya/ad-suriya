@@ -9,7 +9,7 @@ Student developer and aspiring cloud engineer building full-stack, AI-powered pr
 | Project | What it does | Role |
 |---|---|---|
 | [**Venvyora**](https://github.com/ad-suriya/venvyora) | AI-powered startup validation — drafts an assumption sheet from an idea, then simulates 2,000 futures over 36 months to show survival, break-even, and what kills the business. [Live demo](https://venvyora.vercel.app). 🏆 1st prize, Clash of Commits | Team lead |
-| [**WEFT**](https://github.com/ad-suriya/WEFT) | Cross-device work execution that remembers where you stopped — turns a one-line goal into a workflow you can pause on one device and resume on another at the exact step. [Android app](https://github.com/ad-suriya/WEFT) + [web dashboard and Chrome extension](https://github.com/ad-suriya/weft-web-app-). Formerly Task Weave. | Group project |
+| **WEFT** | Cross-device work execution that remembers where you stopped — turns a one-line goal into a workflow you can pause on one device and resume on another at the exact step. Android app + web dashboard and Chrome extension (private repos). Formerly Task Weave. Built for the iQOO hackathon | Team lead |
 | [**Fin Sentinel**](https://github.com/ad-suriya/finsentinal) | Fraud intelligence prototype — two simulated banks share hashed identifiers and risk scores to catch cross-institution fraud (smurfing, layering) without exchanging raw customer data. Built at VVORTEX 2026 (VIT Chennai) | Team lead |
 | [**Dayflow**](https://github.com/ad-suriya/oddo-Hackathon) | An HRMS platform centralizing employee records, attendance, leave, and payroll, with separate access levels for employees and HR/admin. | Team lead |
 
